@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remove-project name="kernel/common" />
+  <remove-project name="kernel/common-modules/wonder" />
+  <remove-project name="platform/external/virtio-media" />
+  <remove-project name="kernel/common-modules/virtual-device" />
+  <remove-project name="kernel/devices/google/raviole" />
+  <remove-project name="kernel/common-modules/trusty" />
+</manifest>

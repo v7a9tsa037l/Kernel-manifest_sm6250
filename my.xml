@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <remote name="me"
+          fetch="https://github.com/v7a9tsa037l"
+          revision="main" />
+
+  <project name="kernel_xiaomi_sm6250-6.18"
+           path="common"
+           remote="me"
+           revision="main" />
+
+</manifest>

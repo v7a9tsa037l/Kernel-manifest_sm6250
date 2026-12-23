@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remote  name="aosp" fetch=".." review="https://android-review.googlesource.com/"/>
+  <remote  name="aosp" fetch="https://android.googlesource.com/" review="https://android-review.googlesource.com/"/>
   <default revision="main-kernel-2026" remote="aosp" sync-j="4"/>
 
   <superproject name="kernel/superproject" remote="aosp" revision="common-android17-6.18"/>
@@ -78,4 +78,6 @@
   <project path="prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9" name="platform/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9" clone-depth="1" />
   <project path="prebuilts/gcc/linux-x86/x86/x86_64-linux-android-4.9" name="platform/prebuilts/gcc/linux-x86/x86/x86_64-linux-android-4.9" clone-depth="1" />
   <project path="u-boot" name="platform/external/u-boot" revision="u-boot-android17" />
+  <include name="remove.xml" />
+  <include name="my.xml" />
 </manifest>
