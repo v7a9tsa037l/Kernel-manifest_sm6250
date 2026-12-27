@@ -10,4 +10,9 @@
            remote="me"
            revision="main" />
 
+  <project name="kernel_xiaomi_sm6250-devicetree"
+           path="common-devicetree"
+           remote="me"
+           revision="main" />
+
 </manifest>
